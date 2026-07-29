@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pilihan Layanan | PTSP Penyelenggara Kristen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --green:#0b5747; --deep:#06342b; --gold:#d4a947; --cream:#f8f7f1; --muted:#66817a; }
+    * {box-sizing:border-box} body {margin:0; font-family:"DM Sans",Arial,sans-serif; color:#173b32; background:var(--cream)}
+    header {min-height:280px; position:relative; overflow:hidden; padding:30px clamp(22px,7vw,102px); color:#fff; background:linear-gradient(120deg,rgba(5,47,39,.97),rgba(12,89,70,.89)),url("https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1800&q=80") center/cover}
+    header::after {content:""; position:absolute; width:480px; height:480px; border-radius:50%; border:1px solid rgba(226,182,79,.35); right:-140px; top:-295px; box-shadow:0 0 0 43px rgba(226,182,79,.05),0 0 0 95px rgba(226,182,79,.04)}
+    .nav {display:flex; justify-content:space-between; align-items:center; position:relative; z-index:1; font-size:13px; font-weight:700}
+    .back {color:#dceee5; text-decoration:none; display:inline-flex; align-items:center; gap:8px}.back:hover {color:#fff}.back b {font-size:19px; font-weight:400}
+    .mini-logo {display:flex; align-items:center; gap:9px; letter-spacing:.08em; text-transform:uppercase; font-size:10px}.mini-logo i {width:28px;height:32px;display:grid;place-items:center;font-style:normal; border:1px solid #e4bc61; border-radius:40% 40% 45% 45%; color:#e4bc61;font-size:15px}
+    .heading {position:relative; z-index:1; max-width:850px; margin:57px auto 0; text-align:center}.heading p {margin:0;color:#e9cf8f;text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:700}.heading h1 {font:700 clamp(35px,5vw,56px)/1.1 "Playfair Display",Georgia,serif; margin:12px 0 0;letter-spacing:-.025em}
+    main {max-width:1220px; margin:-31px auto 0; position:relative; padding:0 24px 55px}.services {display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card {--accent:#56a585; position:relative; min-height:192px; overflow:hidden; padding:23px 21px; color:#173b32; text-decoration:none; background:#fff; border:1px solid #e3ebe6; border-radius:15px; box-shadow:0 10px 28px rgba(19,60,49,.07); transition:transform .2s ease,box-shadow .2s ease}.card:hover,.card:focus-visible {transform:translateY(-6px);box-shadow:0 16px 34px rgba(19,60,49,.15);outline:none}.card::after {content:""; position:absolute; height:106px;width:106px; right:-34px;bottom:-38px;border-radius:50%;background:var(--accent);opacity:.12}.number {color:var(--accent);font-size:11px;font-weight:700;letter-spacing:.12em}.icon {margin:25px 0 15px; width:39px;height:39px; display:grid;place-items:center;border-radius:11px;background:color-mix(in srgb,var(--accent) 14%,white);color:var(--accent);font-size:20px}.name {font-size:19px;font-weight:700;letter-spacing:-.025em}.arrow {position:absolute;right:18px;top:18px;color:var(--accent);font-size:19px}.caption {margin:16px auto 0; text-align:center;color:var(--muted);font-size:13px}.footer {border-top:1px solid #dce6df;padding:22px 24px;text-align:center;color:#789087;font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+    @media(max-width:900px){.services{grid-template-columns:repeat(2,1fr)}} @media(max-width:520px){header{min-height:250px;padding:24px 20px}.mini-logo span{display:none}.heading{margin-top:47px}.services{grid-template-columns:1fr}.card{min-height:150px}.icon{margin:17px 0 12px}main{padding:0 18px 40px}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav"><a class="back" href="index.html"><b>←</b> Halaman Utama</a><span class="mini-logo"><i>✦</i><span>PTSP Penyelenggara Kristen</span></span></nav>
+    <div class="heading"><p>Kementerian Agama Kota Palangka Raya</p><h1>Pilih Layanan Anda</h1></div>
+  </header>
+  <main>
+    <section class="services" aria-label="Daftar layanan digital">
+      <a class="card" style="--accent:#248f74" href="https://script.google.com/macros/s/AKfycbxkW1fe1K4b4_eWuspXmPG7wKjbmMHQwOpiW8lnQndpCP0RvVJiYSR9AK-au7tjM8oI/exec" target="_blank" rel="noopener"><span class="number">01 / LAYANAN</span><span class="arrow">↗</span><div class="icon">✎</div><div class="name">Buku Tamu</div></a>
+      <a class="card" style="--accent:#2877a3" href="https://script.google.com/macros/s/AKfycbzkWHoNjAuzI8Db2pnC-3G0ynpeFfTQEHOTaeI_a-iUyEGuZ1K6PARL6aTP_6Yyqy-paA/exec" target="_blank" rel="noopener"><span class="number">02 / LAYANAN</span><span class="arrow">↗</span><div class="icon">✉</div><div class="name">e-Surat</div></a>
+      <a class="card" style="--accent:#9c6f35" href="https://script.google.com/macros/s/AKfycbwz0OJevl4yZ0LV3KWgLlBP2iPy39UI_H75xGaLaxQ/dev" target="_blank" rel="noopener"><span class="number">03 / LAYANAN</span><span class="arrow">↗</span><div class="icon">✓</div><div class="name">SIAPKAN</div></a>
+      <a class="card" style="--accent:#885aa1" href="https://script.google.com/macros/s/AKfycbzBmfnREzkZYpPWDPhzM2uQN3MnbXdPHdBOr5fzfdqSZLW1Lng4E720o74-_7xKqpk5FA/exec" target="_blank" rel="noopener"><span class="number">04 / LAYANAN</span><span class="arrow">↗</span><div class="icon">▦</div><div class="name">SiDaTin</div></a>
+      <a class="card" style="--accent:#c45a44" href="https://pakatbimaskristen.com/" target="_blank" rel="noopener"><span class="number">05 / LAYANAN</span><span class="arrow">↗</span><div class="icon">⌁</div><div class="name">PAKAT</div></a>
+      <a class="card" style="--accent:#ba8732" href="https://script.google.com/macros/s/AKfycbzWi51qDs9l4OQZ1v_s8d3zoXxqfZbeHqEu_kzLPlmY8keKhsJbiqq0ha0WQV4ZZi3arA/exec" target="_blank" rel="noopener"><span class="number">06 / LAYANAN</span><span class="arrow">↗</span><div class="icon">⌂</div><div class="name">e-TAH</div></a>
+      <a class="card" style="--accent:#397ab3" href="https://script.google.com/macros/s/AKfycbz0pBy1uYPWZrXDFPBETBsqkpQgJQ1e7TnJbAI4Qg-kVyAZ1SzahKKhIqnmqdA94vLN7Q/exec" target="_blank" rel="noopener"><span class="number">07 / LAYANAN</span><span class="arrow">↗</span><div class="icon">♧</div><div class="name">SiGuPAK</div></a>
+    </section>
+    <p class="caption">Pilih salah satu kartu untuk membuka layanan di tab baru.</p>
+  </main>
+  <footer class="footer">PTSP Penyelenggara Kristen · Kementerian Agama Kota Palangka Raya</footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PTSP Penyelenggara Kristen | Kemenag Kota Palangka Raya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --forest:#0c4b3e; --deep:#063028; --mint:#dff4e8; --gold:#e5bb5b; --ink:#17352f; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:#fff; font-family:"DM Sans",Arial,sans-serif; background:var(--deep); }
+    .hero { position:relative; min-height:100svh; isolation:isolate; overflow:hidden; display:flex; flex-direction:column; padding:clamp(22px,4vw,54px); }
+    .hero::before { content:""; position:absolute; inset:0; z-index:-2; background:linear-gradient(120deg,rgba(3,37,30,.94),rgba(10,83,65,.82)),url("https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=2000&q=85") center/cover; }
+    .hero::after { content:""; position:absolute; z-index:-1; width:min(72vw,900px); height:min(72vw,900px); right:-19vw; bottom:-37vw; border:1px solid rgba(229,187,91,.35); border-radius:50%; box-shadow:0 0 0 55px rgba(229,187,91,.045),0 0 0 130px rgba(229,187,91,.035); }
+    .topbar { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+    .brand { display:flex; align-items:center; gap:11px; font-size:11px; letter-spacing:.09em; text-transform:uppercase; font-weight:700; line-height:1.35; }
+    .ministry-mark { width:49px; height:55px; flex:none; filter:drop-shadow(0 5px 12px rgba(0,0,0,.15)); }
+    .impact { display:flex; align-items:center; gap:9px; padding:8px 0; text-align:right; font-size:14px; line-height:1.04; font-weight:700; letter-spacing:-.02em; }
+    .impact-mark { width:27px; height:27px; display:grid; place-items:center; color:var(--gold); border:2px solid var(--gold); border-radius:50% 50% 50% 8%; transform:rotate(-30deg); font-size:17px; }
+    .impact small { display:block; color:#b6dac9; font-weight:500; font-size:9px; letter-spacing:.12em; text-transform:uppercase; margin-top:4px; }
+    main { flex:1; min-height:460px; display:grid; place-items:center; text-align:center; padding:30px 0; }
+    .content { max-width:880px; animation:rise .8s ease-out both; }
+    .eyebrow { display:inline-flex; align-items:center; gap:9px; color:#f9d687; font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+    .eyebrow::before,.eyebrow::after { content:""; display:block; width:30px; height:1px; background:currentColor; }
+    h1 { font-family:"Playfair Display",Georgia,serif; font-size:clamp(41px,6.8vw,82px); line-height:1.08; letter-spacing:-.035em; margin:20px 0 20px; text-wrap:balance; }
+    .lead { color:#d1e7dc; font-size:clamp(15px,1.7vw,19px); line-height:1.65; max-width:600px; margin:0 auto; }
+    .enter { display:inline-flex; flex-direction:column; align-items:center; gap:12px; margin-top:clamp(27px,5vh,52px); color:#fff; font-size:13px; font-weight:600; text-decoration:none; transition:transform .25s ease; }
+    .enter:hover,.enter:focus-visible { transform:translateY(-5px); }
+    .ptsp-logo { width:112px; height:112px; display:grid; place-items:center; position:relative; border-radius:50%; border:1px solid rgba(255,255,255,.55); background:radial-gradient(circle at 32% 23%,#f8d57a,#cb9138); box-shadow:0 14px 32px rgba(0,0,0,.23),inset 0 0 0 7px rgba(255,255,255,.17); }
+    .ptsp-logo::after { content:""; position:absolute; inset:9px; border:1px solid rgba(9,64,52,.45); border-radius:50%; }
+    .ptsp-logo span { color:var(--forest); text-align:center; font-size:15px; font-weight:700; line-height:1.05; z-index:1; }
+    .ptsp-logo b { display:block; font-size:25px; letter-spacing:-.09em; }
+    .foot { display:flex; justify-content:space-between; align-items:center; color:#b8d6c8; font-size:11px; letter-spacing:.06em; text-transform:uppercase; }
+    .scroll { display:flex; gap:7px; align-items:center; } .scroll i { width:5px; height:5px; display:block; border-right:1px solid currentColor; border-bottom:1px solid currentColor; transform:rotate(45deg); margin-top:-3px; }
+    @keyframes rise { from {opacity:0;transform:translateY(22px)} to {opacity:1;transform:none} }
+    @media (max-width:580px) { .brand span { display:none; } .impact { font-size:12px; } .foot span:last-child { display:none; } h1 { font-size:42px; } }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <header class="topbar">
+      <div class="brand" aria-label="Kementerian Agama Republik Indonesia">
+        <svg class="ministry-mark" viewBox="0 0 54 61" role="img" aria-label="Lambang Kementerian Agama"><path d="M27 2 50 11v19c0 14-9.4 23.6-23 29C13.4 53.6 4 44 4 30V11L27 2Z" fill="#f7f4dc" stroke="#e5bb5b" stroke-width="2"/><path d="M27 9 44 16v14c0 10.4-6.8 18-17 22.2C16.8 48 10 40.4 10 30V16L27 9Z" fill="#0b694f"/><path d="m27 14 2.1 4.8 5.2.4-4 3.3 1.3 5-4.6-2.7-4.6 2.7 1.3-5-4-3.3 5.2-.4L27 14Z" fill="#efc256"/><path d="M16 34c5-4.5 17-4.5 22 0-4 4.3-18 4.3-22 0Z" fill="#fff"/><path d="M17 34h20M27 28v12" stroke="#e5bb5b" stroke-width="1.3"/></svg>
+        <span>Kementerian Agama<br>Republik Indonesia</span>
+      </div>
+      <div class="impact" aria-label="Kemenag Berdampak"><span class="impact-mark">✦</span><span>Kemenag<br>Berdampak<small>Ikhlas Beramal</small></span></div>
+    </header>
+
+    <main>
+      <div class="content">
+        <div class="eyebrow">Kota Palangka Raya</div>
+        <h1>Selamat Datang di Layanan PTSP Penyelenggara Kristen</h1>
+        <p class="lead">Akses layanan digital Penyelenggara Kristen Kementerian Agama Kota Palangka Raya dengan mudah, cepat, dan terintegrasi.</p>
+        <a class="enter" href="layanan.html" aria-label="Masuk ke layanan PTSP Kemenag Kota">
+          <span class="ptsp-logo"><span>PTSP<b>KOTA</b></span></span>
+          Klik pada Logo PTSP Kemenag Kota untuk masuk
+        </a>
+      </div>
+    </main>
+    <footer class="foot"><span>Pelayanan Terpadu Satu Pintu</span><span class="scroll">Klik untuk mulai <i></i></span></footer>
+  </section>
+</body>
+</html>
